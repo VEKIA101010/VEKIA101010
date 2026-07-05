@@ -1,13 +1,11 @@
 # 👋 Hi there, I'm frontier_vekia
 
-I'm a humanities student with a passion for tech, currently based in **Beijing 🇨🇳**, preparing for college in **Fall 2027**. My dream school is **USC 🌴**, where I hope to enjoy the mountains, ocean, and long summer days.
-
----
+I'm a humanities student with a passion for tech, currently based in **Beijing 🇨🇳**, preparing for college in **Fall 2027**. 
 
 ## 🧭 About Me
 
-- 🎓 International student aiming for **University of Southern California** (Fall 2027)
-- 📚 Passionate about **history**, **philosophy**, and **critical thinking**
+
+- 📚 Passionate about **history**, **philosophy**,
 - 🛠️ Curious about **mechanics**, both physical and intellectual
 - ⚽ A huge **Chelsea** fan and lifelong **Messi** admirer
 - 🚴‍♂️ I bike, hike, climb, and wander — movement helps me think
